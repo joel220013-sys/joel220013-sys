@@ -26,10 +26,10 @@
 | Signal | Value | Signal | Value |
 |---|---:|---|---:|
 | 📦 Public repositories | **18** | ⭐ Stars received | **0** |
-| 🍴 Forks received | **0** | 👥 Followers | **3** |
+| 🍴 Forks received | **0** | 👥 Followers | **4** |
 | 🔗 Following | **3** | 🛰️ Profile engine | **ACTIVE** |
 
-> This section is generated automatically from GitHub data. **Last generated: `2026-12-01 16:12 UTC`**
+> This section is generated automatically from GitHub data. **Last generated: `2026-12-02 21:39 UTC`**
 
 ---
 
